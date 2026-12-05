@@ -3,3 +3,13 @@ hvem er i rummet lige nu
 hvilke astronauter er på ISS
 fortæl mig hvem der er om bord på rumstationen
 hvem udgør besætningen på ISS
+hvem er om bord på (ISS|den internationale rumstation|rumstationen)
+hvem er på (ISS|den internationale rumstation|rumstationen)
+hvem bor på (ISS|rumstationen) [lige nu]
+hvem er deroppe [lige nu]
+hvem er i rummet
+hvilke astronauter er i rummet [lige nu]
+hvilke astronauter er om bord på (ISS|rumstationen)
+fortæl mig hvem der er på (ISS|rumstationen)
+hvem er besætningen på (ISS|rumstationen)
+hvad hedder astronauterne på (ISS|rumstationen)
