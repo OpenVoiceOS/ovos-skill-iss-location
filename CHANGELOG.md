@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.9.0a1](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.9.0a1) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.8.1a1...0.9.0a1)
+
+**Merged pull requests:**
+
+- feat\(locale\): add pt-PT and pt-BR ISS blacklists [\#132](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/132) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- translate\(da-DK\): add missing blacklists and extend intents [\#131](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/131) ([andlo](https://github.com/andlo))
+
 ## [0.8.1a1](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.8.1a1) (2026-11-26)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.8.0a2...0.8.1a1)
@@ -496,10 +505,6 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/V0.2.7...0.2.8a1)
 
-**Merged pull requests:**
-
-- de-de/translate [\#30](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/30) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
-
 ## [V0.2.7](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/V0.2.7) (2024-11-27)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.2.7...V0.2.7)
@@ -508,17 +513,9 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.2.7a1...0.2.7)
 
-**Merged pull requests:**
-
-- Release 0.2.7a1 [\#29](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/29) ([github-actions[bot]](https://github.com/apps/github-actions))
-
 ## [0.2.7a1](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.2.7a1) (2024-11-27)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.2.6...0.2.7a1)
-
-**Merged pull requests:**
-
-- Add Catalan strings [\#28](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/28) ([gitlocalize-app[bot]](https://github.com/apps/gitlocalize-app))
 
 ## [0.2.6](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.2.6) (2024-11-25)
 
