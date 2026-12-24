@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.9.0a2](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.9.0a2) (2026-12-24)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.9.0a1...0.9.0a2)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#135](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/135) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+- ci: publish the alpha when a fork pull request is merged [\#134](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/134) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.9.0a1](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.9.0a1) (2026-12-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.8.1a1...0.9.0a1)
@@ -477,17 +486,9 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.2.9a1...V0.2.9)
 
-**Merged pull requests:**
-
-- Release 0.2.9a1 [\#33](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/33) ([github-actions[bot]](https://github.com/apps/github-actions))
-
 ## [0.2.9a1](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.2.9a1) (2024-12-02)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.2.8...0.2.9a1)
-
-**Merged pull requests:**
-
-- import galician translations [\#32](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/32) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.2.8](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.2.8) (2024-11-30)
 
@@ -496,10 +497,6 @@
 ## [V0.2.8](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/V0.2.8) (2024-11-30)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.2.8a1...V0.2.8)
-
-**Merged pull requests:**
-
-- Release 0.2.8a1 [\#31](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/31) ([github-actions[bot]](https://github.com/apps/github-actions))
 
 ## [0.2.8a1](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.2.8a1) (2024-11-30)
 
