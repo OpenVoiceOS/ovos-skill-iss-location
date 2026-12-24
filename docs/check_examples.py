@@ -128,17 +128,21 @@ for row in intent_rows:
         check((LOCALE / "en-US" / f"{dialog}.dialog").is_file(), f"no dialog {dialog}")
 
 # README sentences and answers
-dialogs = {l for p in (LOCALE / "en-US").glob("*.dialog") for l in lines(p)}
 for said, answer in rows("README.md", "You say"):
+    allowed = set()
     for sentence in quoted(said):
-        check(intents_of("en-US", sentence), f"en-US: no intent holds {sentence!r}")
+        intents = intents_of("en-US", sentence)
+        check(intents, f"en-US: no intent holds {sentence!r}")
+        allowed |= {l for i in intents for d in spoken[f"{i}.intent"]
+                    for l in lines(LOCALE / "en-US" / f"{d}.dialog")}
     for sentence in quoted(answer):
-        check(sentence in dialogs, f"no en-US dialog line {sentence!r}")
+        check(sentence in allowed, f"{said}: the intent does not speak {sentence!r}")
 
 # failure table
 for row in rows("docs/data-sources.md", "What fails"):
-    for sentence in quoted(row[1]):
-        check(sentence in dialogs, f"no en-US dialog line {sentence!r}")
+    for dialog in re.findall(r"from `([^`]+)`", row[1]):
+        check((LOCALE / "en-US" / f"{dialog}.dialog").is_file() and f'"{dialog}"' in SOURCE,
+              f"the skill does not speak {dialog}")
 
 # language table
 language_rows = rows("docs/voice-commands.md", "Language")
