@@ -26,7 +26,7 @@ ruff check .                            # lint.yml
 python3 docs/check_examples.py          # docs tables against the source
 ```
 
-The workflow files are in `.github/workflows/`. They call the shared workflows of `OpenVoiceOS/gh-automations`.
+The workflow files are in `.github/workflows/`. All of them except `conventional-label.yml` call the shared workflows of `OpenVoiceOS/gh-automations`.
 
 ## Rules that the tests and workflows enforce
 

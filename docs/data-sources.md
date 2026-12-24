@@ -26,11 +26,15 @@ The skill does not send your location to these services. It computes the pass ov
 
 The crew and count intents also call GeoNames, although their answers hold no place name.
 
+The skill downloads the orbit data only when the file `gp.php` is not in the working directory of the process. Skyfield keeps the data in that file, and the skill does not refresh it. Delete that file to get current orbit data at the next pass question.
+
 ## Failures
 
 | What fails | What you hear |
 | :--- | :--- |
-| An open-notify request, or its answer is not valid | A line from `api_unavailable`: the skill cannot reach the tracking service |
+| An open-notify request fails, or its answer is not JSON | A line from `api_unavailable`: the skill cannot reach the tracking service |
+| The crew answer has no `people` key | A line from `api_unavailable` |
+| The position answer is JSON but has no `iss_position` | The general skill error of the framework |
 | GeoNames answers, but with no ocean or country name | A position question gets a line from `location_unknown` |
 | The first GeoNames request gets no answer, or one that is not JSON | The general skill error of the framework |
 | The translation of the place name fails | The general skill error of the framework |

@@ -29,12 +29,13 @@ For a language other than English, the skill translates the place name. It uses 
 
 ### Pass over you
 
-The skill looks for a pass above your horizon in the next 24 hours. The answer gives the time until the station rises, the name of your city, and the length of the pass. The pass can be in daylight or behind cloud, so "visible" does not mean that you can see it.
+The skill looks for a pass above your horizon in the next 24 hours. The answer gives the time until the station rises, the [configured city name](settings.md#your-location), and the length of the pass. The pass can be in daylight or behind cloud, so "visible" does not mean that you can see it.
 
 Limits:
 
 - Where the station does not rise within 24 hours, the skill cannot answer.
 - The skill treats the first event that it finds as the rise. When the station is above the horizon as you ask, the times in the answer can be wrong.
+- The skill does not refresh the orbit data that it downloads, so the predicted times become less accurate with time. To delete the old data, see [Data sources](data-sources.md#services).
 
 ### People on board
 

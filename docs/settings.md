@@ -36,7 +36,7 @@ With `map_style` set to `"cyl"`, the two centre keys have no effect.
 
 ## Your location
 
-The pass prediction reads the location of the session, which by default comes from `mycroft.conf`. It uses `location.coordinate.latitude`, `location.coordinate.longitude` and `location.city.name`.
+The pass prediction reads the latitude and longitude of the session, which by default come from `location.coordinate` in `mycroft.conf`. The city name in the answer comes from `location.city.name` in the `mycroft.conf` of the device that runs the skill, not from the session.
 
 ```json
 {

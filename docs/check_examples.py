@@ -116,10 +116,16 @@ handlers = {d.args[0].value for n in ast.walk(TREE) if isinstance(n, ast.Functio
             if isinstance(d, ast.Call) and ast.unparse(d.func) == "intent_handler"}
 intent_rows = rows("docs/voice-commands.md", "Intent file")
 check({r[0].strip("`") for r in intent_rows} == handlers, "intent table differs from the handlers")
+spoken = {d.args[0].value: {c.args[0].value for c in ast.walk(n)
+                            if isinstance(c, ast.Call) and ast.unparse(c.func) == "self.speak_dialog"}
+          - {"api_unavailable"}
+          for n in ast.walk(TREE) if isinstance(n, ast.FunctionDef) for d in n.decorator_list
+          if isinstance(d, ast.Call) and ast.unparse(d.func) == "intent_handler"}
 for row in intent_rows:
-    for dialog in re.findall(r"`([^`]+)`", row[2]):
+    named = set(re.findall(r"`([^`]+)`", row[2]))
+    check(named == spoken.get(row[0].strip("`")), f"dialogs of {row[0]} differ from the handler")
+    for dialog in named:
         check((LOCALE / "en-US" / f"{dialog}.dialog").is_file(), f"no dialog {dialog}")
-        check(f'"{dialog}"' in SOURCE, f"source does not speak {dialog}")
 
 # README sentences and answers
 dialogs = {l for p in (LOCALE / "en-US").glob("*.dialog") for l in lines(p)}
