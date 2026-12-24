@@ -34,8 +34,7 @@ The workflow files are in `.github/workflows/`. All of them except `conventional
 - Each sentence of those two intent files, and each golden sentence for them, holds one of the `.required` words.
 - Each locale with intent files has a `golden_utterances_<tag>.jsonl` file (`test/end2end/test_golden_utterances.py`).
 - Each language with a negative file also has a golden file.
-- A negative sentence must reach no intent of this skill.
-- The minimum golden routing rate is in `pyproject.toml` (`ovoscope_min_routing_rate`).
+- The end2end run fails when the routing rate is below `ovoscope_min_routing_rate` in `pyproject.toml`. A golden sentence that misses its intent, or a negative sentence that reaches an intent of this skill, lowers the rate and skips its test.
 - The `en-US` locale must exist (`skill-check.yml`).
 - `release_workflow.yml` writes `version.py` and `CHANGELOG.md`. Do not edit them by hand.
 
