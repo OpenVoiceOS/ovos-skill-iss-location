@@ -16,7 +16,7 @@ keywords = ["ovos", "skill", "plugin"]
 dependencies = [
     "requests",
     "skyfield",
-    "chronologia>=0.76.0a1",
+    "chronologia>=0.84.68a1",
     "ovos-workshop>=8.0.0,<10.0.0",
     "ovos-bus-client>=1.0.1",
 ]
