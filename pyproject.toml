@@ -7,6 +7,7 @@ name = "ovos-skill-iss-location"
 dynamic = ["version"]
 description = "info about where is the space station and astronauts on board"
 readme = "README.md"
+requires-python = ">=3.11"
 license = "Apache-2.0"
 authors = [
     {name = "OpenVoiceOS", email = "jarbasai@mailfence.com"}
@@ -15,7 +16,7 @@ keywords = ["ovos", "skill", "plugin"]
 dependencies = [
     "requests",
     "skyfield",
-    "ovos-date-parser>=0.0.3,<1.0.0",
+    "chronologia>=0.76.0a1",
     "ovos-workshop>=8.0.0,<10.0.0",
     "ovos-bus-client>=1.0.1",
 ]

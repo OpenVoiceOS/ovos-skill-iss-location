@@ -1,11 +1,10 @@
 import tempfile
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from os.path import join
 from time import sleep
 
-import pytz
 import requests
-from ovos_date_parser import nice_duration
+from chronologia.spoken import spoken_duration
 from ovos_utils.time import to_local, now_local
 from ovos_workshop.decorators import intent_handler
 from ovos_workshop.skills import OVOSSkill
@@ -204,8 +203,8 @@ class ISSLocationSkill(OVOSSkill):
         delta = pred["length"]
         dur = dt - now_local()
 
-        duration = nice_duration(dur, lang=self.lang)
-        visible_dur = nice_duration(delta, lang=self.lang)
+        duration = spoken_duration(self.lang, dur)
+        visible_dur = spoken_duration(self.lang, delta)
         if self.use_gui:
             caption = self.location_pretty + " " + dt.strftime("%m/%d/%Y, %H:%M:%S")
             image = self.generate_map(lat, lon)
@@ -289,8 +288,7 @@ class SatellitePredictions:
     def to_local_time(utc_iso: str):
         """ensure datetime object is in user timezone"""
         naive_datetime = datetime.strptime(utc_iso, '%Y-%m-%dT%H:%M:%SZ')
-        utc_timezone = pytz.timezone('UTC')
-        dt = utc_timezone.localize(naive_datetime)
+        dt = naive_datetime.replace(tzinfo=timezone.utc)
         return to_local(dt)
 
     @staticmethod
