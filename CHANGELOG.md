@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.9.0a3](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.9.0a3) (2026-12-28)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.9.0a2...0.9.0a3)
+
+**Merged pull requests:**
+
+- refactor: speak the wait and the length of a pass with chronologia [\#137](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/137) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.9.0a2](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.9.0a2) (2026-12-24)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.9.0a1...0.9.0a2)
@@ -466,17 +474,9 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.2.10a1...V0.2.10)
 
-**Merged pull requests:**
-
-- Release 0.2.10a1 [\#35](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/35) ([github-actions[bot]](https://github.com/apps/github-actions))
-
 ## [0.2.10a1](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.2.10a1) (2024-12-02)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.2.9...0.2.10a1)
-
-**Merged pull requests:**
-
-- import basque translations [\#34](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/34) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.2.9](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.2.9) (2024-12-02)
 
