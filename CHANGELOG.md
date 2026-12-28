@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.9.1a1](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.9.1a1) (2026-12-28)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.9.0a3...0.9.1a1)
+
+**Merged pull requests:**
+
+- fix: say a Swedish length of days with "dag" [\#139](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/139) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.9.0a3](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.9.0a3) (2026-12-28)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.9.0a2...0.9.0a3)
@@ -445,10 +453,6 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.2.11a2...0.2.11)
 
-**Merged pull requests:**
-
-- Release 0.2.11a1 [\#37](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/37) ([github-actions[bot]](https://github.com/apps/github-actions))
-
 ## [0.2.11a2](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.2.11a2) (2025-01-25)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.2.11a1...0.2.11a2)
@@ -461,10 +465,6 @@
 ## [0.2.11a1](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.2.11a1) (2025-01-25)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-iss-location/compare/0.2.10...0.2.11a1)
-
-**Merged pull requests:**
-
-- fix: catalan [\#36](https://github.com/OpenVoiceOS/ovos-skill-iss-location/pull/36) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.2.10](https://github.com/OpenVoiceOS/ovos-skill-iss-location/tree/0.2.10) (2024-12-02)
 
